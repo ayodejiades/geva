@@ -15,7 +15,7 @@
 [![Stack](https://img.shields.io/badge/stack-React%2019%20%C2%B7%20Vite%20%C2%B7%20Tailwind%203.4-2D2424?style=flat-square)](package.json)
 [![License](https://img.shields.io/badge/license-MIT-9FB1D0?style=flat-square)](LICENSE)
 
-[**Live Sanctuary Pilot ↗**](http://localhost:5173) &nbsp;&bull;&nbsp;
+[**Live Sanctuary Pilot ↗**](https://geva-new.vercel.app) &nbsp;&bull;&nbsp;
 [**Release Notes v1.0.0 ↗**](RELEASE-NOTES.md) &nbsp;&bull;&nbsp;
 [**Clinical SBAR Brief ↗**](#clinical-visit-passport-sbar-format) &nbsp;&bull;&nbsp;
 [**Evaluation Personas ↗**](#1-click-evaluator-personas-rapid-scoring) &nbsp;&bull;&nbsp;
